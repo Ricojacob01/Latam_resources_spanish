@@ -1,0 +1,481 @@
+transformador_id,circuito,subestacion,canton,tipo_zona,anio_instalacion,edad_anios,capacidad_kva,carga_promedio_pct,temperatura_aceite_c,mantenimientos_12m,dias_desde_ultimo_mantenimiento,clientes_conectados,falla_12m
+TR-10001,OES-04,SE Oeste,Tibás,Residencial,2000,26,75,56.0,79.1,0,1113,114,0
+TR-10002,CEN-10,SE Central,Mora,Residencial,2003,23,25,73.6,77.7,2,195,77,0
+TR-10003,LIN-07,SE Lindora,Moravia,Residencial,1999,27,25,68.0,83.0,1,157,52,1
+TR-10004,SUR-01,SE Sur,Curridabat,Comercial,2005,21,167,63.0,76.1,2,169,19,0
+TR-10005,GRA-07,SE Granadilla,Curridabat,Comercial,2003,23,167,68.6,72.1,0,890,29,0
+TR-10006,CEN-12,SE Central,Montes de Oca,Residencial,2023,3,75,65.0,71.5,2,78,30,0
+TR-10007,SUR-09,SE Sur,Desamparados,Industrial,2025,1,500,102.7,92.8,1,71,3,1
+TR-10008,GRA-09,SE Granadilla,Vásquez de Coronado,Comercial,2002,24,75,68.1,82.3,2,150,30,0
+TR-10009,CEN-05,SE Central,Belén,Comercial,2018,8,50,102.5,87.2,2,151,18,0
+TR-10010,OES-11,SE Oeste,Tibás,Comercial,2011,15,50,90.4,92.4,3,57,4,1
+TR-10011,OES-10,SE Oeste,Goicoechea,Residencial,2008,18,25,57.8,76.9,0,1049,111,1
+TR-10012,GRA-12,SE Granadilla,Moravia,Comercial,2010,16,75,66.6,77.9,2,173,20,0
+TR-10013,EST-10,SE Este,Goicoechea,Residencial,2013,13,37.5,81.5,82.9,2,23,28,1
+TR-10014,CEN-01,SE Central,Vásquez de Coronado,Comercial,2018,8,100,73.2,72.3,2,147,22,0
+TR-10015,LIN-08,SE Lindora,Curridabat,Residencial,2021,5,25,55.8,71.7,2,185,37,0
+TR-10016,GRA-12,SE Granadilla,Santa Ana,Comercial,2010,16,75,71.4,83.1,1,55,25,0
+TR-10017,OES-07,SE Oeste,Vásquez de Coronado,Residencial,2012,14,50,80.1,70.4,2,228,68,0
+TR-10018,OES-09,SE Oeste,Curridabat,Residencial,2005,21,25,44.1,73.4,1,43,73,0
+TR-10019,EST-01,SE Este,Tibás,Comercial,2013,13,75,80.6,90.0,3,162,22,0
+TR-10020,EST-02,SE Este,Escazú,Residencial,2009,17,75,61.8,81.1,3,214,60,0
+TR-10021,SUR-10,SE Sur,San José,Residencial,2006,20,50,58.1,79.0,2,23,67,0
+TR-10022,NOR-01,SE Norte,Goicoechea,Residencial,2011,15,50,73.8,81.0,3,180,98,0
+TR-10023,GRA-07,SE Granadilla,Montes de Oca,Residencial,1991,35,50,64.2,87.6,0,622,64,1
+TR-10024,CEN-05,SE Central,San José,Residencial,2012,14,25,57.1,74.3,2,169,17,0
+TR-10025,OES-03,SE Oeste,Goicoechea,Comercial,2013,13,75,69.2,75.0,1,187,4,0
+TR-10026,COL-04,SE Colima,Curridabat,Residencial,2007,19,37.5,47.7,73.2,2,203,84,0
+TR-10027,CEN-01,SE Central,Moravia,Residencial,2011,15,50,83.8,89.1,1,180,90,0
+TR-10028,SUR-06,SE Sur,Moravia,Comercial,2020,6,100,56.6,80.5,2,180,19,0
+TR-10029,EST-12,SE Este,Alajuelita,Residencial,2002,24,50,60.1,82.0,1,232,50,0
+TR-10030,GRA-11,SE Granadilla,Moravia,Comercial,2015,11,167,69.6,84.8,3,110,30,0
+TR-10031,SUR-06,SE Sur,Santa Ana,Residencial,2016,10,25,64.8,78.5,2,75,104,0
+TR-10032,EST-09,SE Este,Mora,Residencial,2006,20,75,72.7,82.0,2,30,109,0
+TR-10033,SUR-06,SE Sur,San José,Residencial,2004,22,25,78.4,89.7,0,797,60,0
+TR-10034,EST-03,SE Este,Aserrí,Residencial,2005,21,25,69.2,83.1,1,97,42,0
+TR-10035,LIN-08,SE Lindora,Escazú,Residencial,1996,30,25,84.7,87.0,2,185,30,0
+TR-10036,NOR-06,SE Norte,Moravia,Residencial,2014,12,50,53.9,79.7,2,42,118,0
+TR-10037,LIN-07,SE Lindora,Goicoechea,Residencial,2018,8,75,67.5,76.3,2,226,74,0
+TR-10038,COL-04,SE Colima,Vásquez de Coronado,Residencial,2001,25,37.5,87.0,87.5,1,50,55,1
+TR-10039,NOR-06,SE Norte,Goicoechea,Comercial,1998,28,50,70.9,84.2,2,182,16,0
+TR-10040,LIN-02,SE Lindora,Vásquez de Coronado,Comercial,2018,8,75,45.4,63.9,2,35,27,0
+TR-10041,EST-06,SE Este,Moravia,Comercial,2020,6,167,64.8,79.4,1,23,28,0
+TR-10042,SUR-06,SE Sur,San José,Comercial,2003,23,167,75.1,79.7,1,114,21,0
+TR-10043,EST-06,SE Este,Moravia,Industrial,1988,38,250,68.2,84.2,1,99,4,0
+TR-10044,EST-02,SE Este,Goicoechea,Residencial,1989,37,25,73.9,90.9,2,79,75,0
+TR-10045,SUR-08,SE Sur,Alajuelita,Residencial,1997,29,25,50.1,75.0,1,143,118,0
+TR-10046,SUR-09,SE Sur,Tibás,Residencial,2005,21,37.5,56.2,70.5,0,1248,23,0
+TR-10047,LIN-08,SE Lindora,Belén,Residencial,2013,13,37.5,79.6,89.2,2,224,37,0
+TR-10048,COL-11,SE Colima,Curridabat,Residencial,2000,26,37.5,79.9,91.0,1,129,80,0
+TR-10049,GRA-03,SE Granadilla,Vásquez de Coronado,Comercial,2025,1,100,64.3,71.5,3,156,27,0
+TR-10050,EST-12,SE Este,Vásquez de Coronado,Comercial,2000,26,50,93.7,96.4,0,652,13,1
+TR-10051,EST-08,SE Este,Vásquez de Coronado,Comercial,2003,23,75,92.7,90.9,0,1002,21,1
+TR-10052,OES-08,SE Oeste,Belén,Residencial,2013,13,50,55.0,77.3,2,140,15,0
+TR-10053,SUR-06,SE Sur,Moravia,Comercial,2009,17,75,65.6,81.0,1,189,10,0
+TR-10054,NOR-06,SE Norte,Alajuelita,Industrial,1994,32,500,110.4,98,0,736,3,1
+TR-10055,GRA-02,SE Granadilla,Aserrí,Industrial,2005,21,250,67.3,82.7,1,202,2,1
+TR-10056,NOR-07,SE Norte,Belén,Comercial,1986,40,100,81.1,91.2,2,22,20,0
+TR-10057,EST-02,SE Este,Moravia,Residencial,2006,20,50,50.7,69.0,1,171,21,0
+TR-10058,GRA-06,SE Granadilla,Alajuelita,Residencial,2025,1,25,60.9,75.1,1,40,90,0
+TR-10059,COL-11,SE Colima,Desamparados,Residencial,2002,24,75,34.3,66.2,1,101,32,0
+TR-10060,SUR-01,SE Sur,Alajuelita,Residencial,1995,31,25,63.9,82.7,0,1115,57,1
+TR-10061,GRA-12,SE Granadilla,Tibás,Residencial,2009,17,50,78.3,81.1,2,172,38,0
+TR-10062,COL-08,SE Colima,Vásquez de Coronado,Residencial,2020,6,37.5,64.9,76.0,2,139,115,0
+TR-10063,COL-12,SE Colima,Alajuelita,Residencial,2017,9,37.5,61.7,78.1,1,114,118,0
+TR-10064,OES-02,SE Oeste,Escazú,Residencial,2006,20,25,54.3,75.9,1,212,117,0
+TR-10065,CEN-04,SE Central,Vásquez de Coronado,Residencial,2013,13,25,49.0,75.9,1,29,60,0
+TR-10066,CEN-04,SE Central,Moravia,Comercial,2024,2,50,43.8,66.3,2,36,10,0
+TR-10067,SUR-02,SE Sur,Aserrí,Residencial,1999,27,37.5,53.1,72.4,1,158,45,0
+TR-10068,GRA-02,SE Granadilla,Aserrí,Residencial,2009,17,75,70.4,77.8,1,179,37,0
+TR-10069,LIN-07,SE Lindora,Tibás,Residencial,2012,14,37.5,87.8,87.6,2,39,110,0
+TR-10070,NOR-08,SE Norte,Montes de Oca,Comercial,2006,20,100,68.2,83.9,2,55,30,0
+TR-10071,COL-11,SE Colima,La Unión,Residencial,2019,7,50,61.2,80.7,2,25,98,0
+TR-10072,SUR-10,SE Sur,Tibás,Residencial,2016,10,37.5,49.1,69.4,3,27,58,0
+TR-10073,GRA-03,SE Granadilla,Mora,Residencial,2018,8,75,57.7,75.8,2,176,82,0
+TR-10074,SUR-03,SE Sur,Mora,Residencial,2019,7,75,81.3,82.4,1,232,56,0
+TR-10075,GRA-12,SE Granadilla,Vásquez de Coronado,Residencial,2002,24,75,63.7,80.5,0,668,55,1
+TR-10076,NOR-12,SE Norte,Desamparados,Residencial,2016,10,75,105.3,95.7,3,103,36,0
+TR-10077,COL-04,SE Colima,Tibás,Residencial,2015,11,75,60.1,74.7,1,135,46,1
+TR-10078,SUR-03,SE Sur,Curridabat,Comercial,2002,24,75,57.0,74.3,1,147,5,0
+TR-10079,LIN-09,SE Lindora,Vásquez de Coronado,Residencial,2012,14,50,81.8,88.2,0,994,79,0
+TR-10080,COL-09,SE Colima,Belén,Residencial,2021,5,50,76.4,85.7,0,937,89,0
+TR-10081,OES-04,SE Oeste,Escazú,Comercial,2007,19,167,89.9,83.3,2,131,10,1
+TR-10082,OES-04,SE Oeste,La Unión,Industrial,2017,9,333,83.3,76.9,0,1006,2,1
+TR-10083,OES-06,SE Oeste,Desamparados,Residencial,2015,11,75,54.9,75.3,2,229,39,0
+TR-10084,LIN-04,SE Lindora,Alajuelita,Residencial,2004,22,25,80.7,91.8,1,128,111,1
+TR-10085,OES-08,SE Oeste,Vásquez de Coronado,Residencial,2019,7,50,68.2,78.1,0,782,38,0
+TR-10086,COL-02,SE Colima,Montes de Oca,Residencial,2013,13,37.5,74.9,77.0,1,86,114,0
+TR-10087,OES-07,SE Oeste,Mora,Residencial,2007,19,50,63.9,76.3,3,168,54,0
+TR-10088,SUR-09,SE Sur,Vásquez de Coronado,Residencial,2019,7,50,71.6,82.2,4,206,90,0
+TR-10089,SUR-05,SE Sur,Santa Ana,Residencial,2000,26,25,80.2,92.9,0,710,104,1
+TR-10090,GRA-10,SE Granadilla,Goicoechea,Comercial,2013,13,100,78.7,92.9,0,1138,18,1
+TR-10091,LIN-07,SE Lindora,Vásquez de Coronado,Residencial,2011,15,75,43.3,74.1,2,31,92,0
+TR-10092,OES-06,SE Oeste,La Unión,Comercial,2018,8,100,79.7,86.3,2,39,9,0
+TR-10093,GRA-02,SE Granadilla,Curridabat,Comercial,2015,11,50,58.5,74.9,2,127,7,0
+TR-10094,COL-01,SE Colima,San José,Comercial,1994,32,50,102.1,98,0,783,21,1
+TR-10095,EST-05,SE Este,Alajuelita,Residencial,2025,1,37.5,36.8,58.7,1,37,73,0
+TR-10096,EST-01,SE Este,Desamparados,Comercial,2013,13,75,97.7,89.4,2,209,20,1
+TR-10097,SUR-01,SE Sur,Aserrí,Comercial,2005,21,167,68.0,85.3,2,39,15,0
+TR-10098,SUR-02,SE Sur,Aserrí,Residencial,2013,13,25,85.0,85.3,1,109,115,1
+TR-10099,OES-07,SE Oeste,Mora,Residencial,2010,16,50,88.2,91.5,3,112,75,0
+TR-10100,CEN-09,SE Central,Curridabat,Comercial,2021,5,100,101.1,82.8,2,98,12,0
+TR-10101,OES-04,SE Oeste,Mora,Industrial,2012,14,500,84.1,90.0,2,96,1,0
+TR-10102,OES-04,SE Oeste,Alajuelita,Comercial,2021,5,50,46.9,72.4,2,27,30,0
+TR-10103,COL-11,SE Colima,San José,Industrial,2017,9,250,94.0,97.1,2,167,4,0
+TR-10104,LIN-06,SE Lindora,La Unión,Comercial,2003,23,100,105.5,98,0,1146,24,1
+TR-10105,CEN-08,SE Central,Santa Ana,Comercial,2001,25,167,90.3,98,2,240,7,1
+TR-10106,NOR-05,SE Norte,Curridabat,Residencial,2000,26,25,66.7,87.3,2,155,75,0
+TR-10107,EST-04,SE Este,Santa Ana,Industrial,2012,14,333,62.7,77.9,1,230,4,0
+TR-10108,LIN-04,SE Lindora,Belén,Residencial,2021,5,75,53.6,71.5,2,202,45,0
+TR-10109,SUR-03,SE Sur,Montes de Oca,Residencial,2005,21,37.5,72.2,88.6,1,139,73,0
+TR-10110,SUR-12,SE Sur,Santa Ana,Comercial,2007,19,167,76.3,81.0,3,214,20,0
+TR-10111,SUR-02,SE Sur,Mora,Residencial,2013,13,37.5,51.7,73.0,2,167,55,0
+TR-10112,SUR-03,SE Sur,Desamparados,Residencial,2016,10,75,63.5,75.1,4,212,106,0
+TR-10113,SUR-07,SE Sur,La Unión,Residencial,2001,25,25,68.7,80.1,0,937,103,1
+TR-10114,CEN-11,SE Central,Curridabat,Residencial,2011,15,25,74.8,76.3,2,171,28,0
+TR-10115,GRA-04,SE Granadilla,Montes de Oca,Residencial,2007,19,75,67.3,82.1,2,154,79,0
+TR-10116,COL-12,SE Colima,Vásquez de Coronado,Comercial,2012,14,50,77.3,83.0,2,41,4,1
+TR-10117,CEN-01,SE Central,La Unión,Residencial,2009,17,37.5,66.8,80.8,2,62,64,0
+TR-10118,OES-06,SE Oeste,Escazú,Residencial,2005,21,37.5,63.2,81.2,1,55,68,0
+TR-10119,GRA-08,SE Granadilla,Vásquez de Coronado,Comercial,2001,25,167,75.6,84.0,1,201,9,0
+TR-10120,NOR-04,SE Norte,Tibás,Residencial,2025,1,75,69.5,76.7,1,127,30,0
+TR-10121,OES-05,SE Oeste,Aserrí,Comercial,1989,37,167,71.0,83.5,1,86,14,0
+TR-10122,OES-07,SE Oeste,Escazú,Comercial,2025,1,75,74.3,86.8,1,168,10,0
+TR-10123,OES-08,SE Oeste,Desamparados,Residencial,1995,31,37.5,49.7,74.6,2,211,67,0
+TR-10124,EST-01,SE Este,Desamparados,Residencial,2025,1,37.5,62.9,73.7,1,181,34,0
+TR-10125,GRA-12,SE Granadilla,Escazú,Residencial,1994,32,50,64.6,84.5,1,185,30,1
+TR-10126,GRA-09,SE Granadilla,Santa Ana,Residencial,2006,20,37.5,70.2,82.5,1,65,64,0
+TR-10127,NOR-11,SE Norte,Belén,Comercial,2025,1,75,80.1,85.4,1,28,20,0
+TR-10128,OES-03,SE Oeste,Curridabat,Residencial,2000,26,50,77.5,83.5,2,25,36,0
+TR-10129,COL-10,SE Colima,Belén,Comercial,2005,21,75,68.5,84.4,2,121,14,1
+TR-10130,LIN-02,SE Lindora,Moravia,Industrial,1996,30,167,81.0,82.0,2,204,4,1
+TR-10131,SUR-04,SE Sur,San José,Residencial,2009,17,75,81.3,84.4,2,172,86,0
+TR-10132,LIN-05,SE Lindora,Escazú,Comercial,2008,18,50,87.6,91.2,3,26,9,1
+TR-10133,EST-01,SE Este,Aserrí,Residencial,2019,7,25,84.4,84.0,3,173,98,0
+TR-10134,CEN-09,SE Central,La Unión,Residencial,2005,21,75,75.2,84.7,1,78,62,0
+TR-10135,EST-03,SE Este,Mora,Comercial,1996,30,167,66.2,85.3,3,222,18,0
+TR-10136,LIN-05,SE Lindora,Santa Ana,Comercial,2003,23,167,67.8,78.7,1,193,12,0
+TR-10137,OES-11,SE Oeste,La Unión,Residencial,2013,13,75,49.4,69.6,3,133,66,0
+TR-10138,OES-04,SE Oeste,San José,Comercial,2016,10,50,64.9,75.8,1,92,16,0
+TR-10139,CEN-06,SE Central,Belén,Residencial,2022,4,37.5,77.5,82.8,3,221,101,0
+TR-10140,OES-01,SE Oeste,Alajuelita,Residencial,2024,2,75,45.8,67.1,2,232,91,0
+TR-10141,LIN-07,SE Lindora,Tibás,Residencial,2025,1,37.5,61.7,76.0,1,193,15,0
+TR-10142,LIN-02,SE Lindora,Desamparados,Industrial,2016,10,167,80.4,79.4,2,31,4,0
+TR-10143,GRA-07,SE Granadilla,San José,Residencial,2016,10,75,63.3,77.5,2,219,87,0
+TR-10144,EST-03,SE Este,Vásquez de Coronado,Residencial,1999,27,25,46.5,79.5,1,225,69,0
+TR-10145,EST-08,SE Este,Curridabat,Residencial,2012,14,75,67.5,79.1,0,648,49,0
+TR-10146,COL-07,SE Colima,Escazú,Residencial,2010,16,37.5,76.3,88.7,3,132,72,0
+TR-10147,NOR-05,SE Norte,Aserrí,Comercial,2013,13,167,93.1,85.0,2,240,6,0
+TR-10148,EST-12,SE Este,Aserrí,Residencial,2018,8,75,73.8,83.2,1,62,74,0
+TR-10149,OES-03,SE Oeste,Desamparados,Industrial,2004,22,500,66.3,86.3,2,191,3,0
+TR-10150,SUR-03,SE Sur,Goicoechea,Residencial,2021,5,75,98.1,88.1,1,44,77,0
+TR-10151,CEN-12,SE Central,Belén,Residencial,2022,4,50,77.9,89.6,2,39,52,0
+TR-10152,COL-06,SE Colima,Goicoechea,Industrial,2004,22,333,59.3,77.8,0,393,3,0
+TR-10153,SUR-09,SE Sur,Moravia,Residencial,2009,17,37.5,68.4,81.4,1,220,62,0
+TR-10154,NOR-08,SE Norte,Escazú,Residencial,2025,1,50,65.8,79.2,0,1001,68,1
+TR-10155,LIN-12,SE Lindora,Aserrí,Residencial,2003,23,50,61.4,79.0,1,46,60,0
+TR-10156,EST-02,SE Este,Belén,Residencial,2004,22,50,70.6,77.2,0,1239,95,0
+TR-10157,CEN-05,SE Central,Moravia,Residencial,2016,10,25,61.6,77.0,1,144,95,0
+TR-10158,GRA-10,SE Granadilla,La Unión,Residencial,2022,4,75,109.0,86.4,1,93,33,0
+TR-10159,CEN-06,SE Central,Desamparados,Comercial,2025,1,50,54.1,70.6,1,153,17,0
+TR-10160,LIN-07,SE Lindora,Alajuelita,Residencial,2000,26,75,75.8,85.5,0,1025,59,1
+TR-10161,CEN-07,SE Central,Aserrí,Comercial,2016,10,167,68.1,75.7,1,158,7,0
+TR-10162,OES-05,SE Oeste,Escazú,Residencial,2009,17,50,71.3,78.0,2,69,101,0
+TR-10163,SUR-12,SE Sur,La Unión,Residencial,2006,20,25,47.3,65.4,1,231,44,0
+TR-10164,LIN-07,SE Lindora,Curridabat,Comercial,2006,20,100,71.7,85.1,2,239,15,0
+TR-10165,CEN-12,SE Central,Santa Ana,Residencial,2024,2,75,75.8,78.5,2,146,33,0
+TR-10166,EST-03,SE Este,San José,Residencial,1990,36,25,66.8,88.1,3,160,58,0
+TR-10167,LIN-11,SE Lindora,Tibás,Comercial,2022,4,167,78.1,74.4,1,116,20,0
+TR-10168,COL-11,SE Colima,Curridabat,Residencial,2001,25,50,80.9,86.8,2,129,16,0
+TR-10169,NOR-12,SE Norte,Santa Ana,Residencial,1999,27,75,54.0,72.5,1,205,78,0
+TR-10170,SUR-05,SE Sur,Aserrí,Comercial,2002,24,167,63.4,76.0,1,71,24,1
+TR-10171,OES-10,SE Oeste,San José,Residencial,2005,21,37.5,72.4,81.7,1,103,73,0
+TR-10172,GRA-08,SE Granadilla,Belén,Residencial,2025,1,50,66.0,74.7,1,170,26,0
+TR-10173,EST-10,SE Este,Mora,Residencial,2006,20,37.5,90.2,92.0,1,143,50,0
+TR-10174,OES-02,SE Oeste,Mora,Residencial,2012,14,75,76.5,85.2,2,217,117,0
+TR-10175,NOR-03,SE Norte,Desamparados,Industrial,2009,17,333,82.3,78.8,4,216,4,0
+TR-10176,SUR-05,SE Sur,Mora,Comercial,1998,28,100,56.3,78.8,1,219,12,0
+TR-10177,NOR-02,SE Norte,Escazú,Industrial,1993,33,250,66.9,83.4,1,222,2,0
+TR-10178,LIN-08,SE Lindora,Alajuelita,Comercial,2013,13,100,96.9,98,2,157,16,0
+TR-10179,EST-06,SE Este,La Unión,Residencial,2011,15,50,60.5,74.5,1,37,25,0
+TR-10180,LIN-09,SE Lindora,Curridabat,Comercial,2008,18,50,103.8,98,3,32,15,0
+TR-10181,SUR-07,SE Sur,Santa Ana,Residencial,2001,25,37.5,69.6,94.0,2,180,19,0
+TR-10182,LIN-06,SE Lindora,Desamparados,Residencial,2015,11,37.5,70.7,81.3,2,157,81,0
+TR-10183,LIN-05,SE Lindora,Tibás,Residencial,2011,15,37.5,65.6,80.2,3,88,41,0
+TR-10184,CEN-12,SE Central,Aserrí,Comercial,2025,1,75,88.0,87.9,2,103,14,0
+TR-10185,SUR-08,SE Sur,Aserrí,Comercial,2011,15,50,94.5,84.5,0,692,27,0
+TR-10186,EST-10,SE Este,Montes de Oca,Comercial,1992,34,50,53.6,72.4,1,69,17,0
+TR-10187,NOR-01,SE Norte,Montes de Oca,Residencial,2015,11,37.5,55.4,76.7,1,21,55,0
+TR-10188,NOR-12,SE Norte,Alajuelita,Comercial,2003,23,50,61.8,81.5,2,226,29,0
+TR-10189,NOR-08,SE Norte,Aserrí,Residencial,1995,31,37.5,73.1,87.0,1,32,83,0
+TR-10190,SUR-05,SE Sur,Montes de Oca,Residencial,2014,12,37.5,82.4,81.2,2,22,49,1
+TR-10191,GRA-03,SE Granadilla,Moravia,Comercial,2015,11,75,80.3,89.3,4,46,8,0
+TR-10192,COL-08,SE Colima,Vásquez de Coronado,Residencial,2010,16,37.5,54.8,75.8,2,163,101,0
+TR-10193,NOR-09,SE Norte,Alajuelita,Comercial,2008,18,50,82.0,91.2,1,29,7,0
+TR-10194,CEN-07,SE Central,Aserrí,Residencial,2001,25,75,72.1,92.3,0,676,49,0
+TR-10195,OES-08,SE Oeste,Tibás,Residencial,2011,15,25,46.1,72.3,2,52,39,0
+TR-10196,COL-01,SE Colima,Mora,Residencial,2004,22,37.5,87.0,93.4,1,210,73,1
+TR-10197,NOR-04,SE Norte,Curridabat,Residencial,2016,10,37.5,56.5,69.0,2,195,120,0
+TR-10198,COL-02,SE Colima,Montes de Oca,Residencial,2013,13,37.5,65.8,80.0,3,67,21,1
+TR-10199,SUR-10,SE Sur,Moravia,Industrial,2005,21,167,80.3,82.9,2,25,3,0
+TR-10200,OES-08,SE Oeste,Moravia,Residencial,2008,18,50,91.4,93.1,2,215,78,0
+TR-10201,COL-06,SE Colima,Belén,Residencial,2004,22,75,75.8,88.2,2,30,21,1
+TR-10202,COL-03,SE Colima,Tibás,Residencial,2019,7,75,73.5,76.6,2,129,93,0
+TR-10203,NOR-02,SE Norte,La Unión,Comercial,2020,6,50,81.6,78.3,1,27,30,0
+TR-10204,GRA-05,SE Granadilla,Curridabat,Comercial,2024,2,75,55.4,69.6,3,179,5,0
+TR-10205,CEN-08,SE Central,Belén,Residencial,2008,18,50,60.3,87.7,1,97,42,0
+TR-10206,CEN-03,SE Central,Escazú,Residencial,2012,14,75,73.2,86.3,2,82,83,0
+TR-10207,CEN-05,SE Central,Curridabat,Comercial,2020,6,167,77.1,89.2,1,205,19,1
+TR-10208,GRA-12,SE Granadilla,Escazú,Residencial,2007,19,37.5,62.3,81.0,1,119,104,0
+TR-10209,CEN-08,SE Central,Montes de Oca,Comercial,2020,6,167,68.7,76.4,3,166,30,0
+TR-10210,SUR-12,SE Sur,Tibás,Comercial,2012,14,100,80.7,90.6,1,79,14,0
+TR-10211,CEN-05,SE Central,Curridabat,Residencial,2007,19,25,77.0,86.0,1,41,66,0
+TR-10212,OES-12,SE Oeste,Mora,Residencial,1986,40,25,66.3,88.5,1,48,22,0
+TR-10213,GRA-06,SE Granadilla,Goicoechea,Residencial,2009,17,25,71.5,84.8,3,145,120,0
+TR-10214,GRA-09,SE Granadilla,Goicoechea,Residencial,1997,29,25,78.6,87.1,1,71,32,1
+TR-10215,GRA-08,SE Granadilla,La Unión,Comercial,1993,33,167,88.5,93.9,1,233,26,0
+TR-10216,CEN-12,SE Central,Curridabat,Comercial,2011,15,75,101.4,97.1,4,122,20,0
+TR-10217,NOR-04,SE Norte,Santa Ana,Residencial,2025,1,25,76.8,82.2,2,61,25,0
+TR-10218,OES-03,SE Oeste,Goicoechea,Comercial,2003,23,100,56.7,82.5,0,1215,26,0
+TR-10219,CEN-08,SE Central,Desamparados,Industrial,2017,9,167,52.3,72.2,2,126,4,0
+TR-10220,OES-04,SE Oeste,Desamparados,Residencial,2015,11,25,52.7,71.3,4,118,99,0
+TR-10221,LIN-11,SE Lindora,Tibás,Comercial,1995,31,75,69.7,82.2,0,749,27,1
+TR-10222,LIN-02,SE Lindora,Aserrí,Residencial,2007,19,50,69.0,81.7,1,92,53,0
+TR-10223,NOR-06,SE Norte,Curridabat,Residencial,1996,30,37.5,59.7,88.2,2,160,119,0
+TR-10224,COL-02,SE Colima,Escazú,Residencial,1992,34,50,63.2,84.9,2,106,61,0
+TR-10225,OES-07,SE Oeste,Santa Ana,Comercial,2023,3,100,72.7,79.1,2,102,18,0
+TR-10226,OES-02,SE Oeste,Moravia,Comercial,2001,25,50,57.1,84.6,0,928,13,1
+TR-10227,SUR-11,SE Sur,Tibás,Industrial,2002,24,167,79.2,84.7,1,230,2,0
+TR-10228,SUR-04,SE Sur,Mora,Comercial,2017,9,50,59.8,80.6,0,970,19,1
+TR-10229,SUR-10,SE Sur,San José,Residencial,2006,20,25,48.5,76.5,1,27,113,0
+TR-10230,NOR-06,SE Norte,Mora,Residencial,2008,18,25,65.6,83.7,0,688,33,1
+TR-10231,SUR-03,SE Sur,Belén,Residencial,2003,23,25,68.1,82.4,0,466,61,0
+TR-10232,LIN-04,SE Lindora,Belén,Residencial,2009,17,37.5,80.4,92.6,1,35,22,1
+TR-10233,NOR-01,SE Norte,La Unión,Residencial,2011,15,25,68.0,79.1,0,717,103,0
+TR-10234,OES-08,SE Oeste,Curridabat,Residencial,2003,23,75,79.9,89.0,2,101,89,0
+TR-10235,LIN-03,SE Lindora,Montes de Oca,Residencial,2016,10,25,63.6,77.6,1,167,18,0
+TR-10236,OES-09,SE Oeste,Belén,Residencial,2017,9,37.5,73.8,74.3,3,239,65,0
+TR-10237,COL-11,SE Colima,Mora,Residencial,2018,8,75,84.9,82.5,0,952,89,0
+TR-10238,NOR-03,SE Norte,Goicoechea,Residencial,2008,18,75,70.6,84.2,2,233,55,0
+TR-10239,CEN-10,SE Central,Tibás,Industrial,1994,32,250,83.4,93.7,1,114,2,1
+TR-10240,GRA-06,SE Granadilla,Aserrí,Comercial,2000,26,75,78.2,90.4,1,224,15,1
+TR-10241,LIN-10,SE Lindora,Desamparados,Residencial,2025,1,25,87.3,91.2,2,206,19,0
+TR-10242,CEN-09,SE Central,Goicoechea,Comercial,2014,12,167,40.4,64.1,1,35,16,0
+TR-10243,EST-11,SE Este,Escazú,Residencial,2025,1,50,86.3,83.8,0,834,31,1
+TR-10244,OES-07,SE Oeste,Aserrí,Residencial,2025,1,25,74.3,78.3,2,104,26,0
+TR-10245,COL-10,SE Colima,Vásquez de Coronado,Comercial,2016,10,100,56.5,75.6,2,161,10,0
+TR-10246,NOR-05,SE Norte,Mora,Residencial,2000,26,50,46.8,75.2,0,408,113,0
+TR-10247,CEN-03,SE Central,Escazú,Residencial,2005,21,75,96.0,94.6,1,46,76,0
+TR-10248,SUR-03,SE Sur,Goicoechea,Comercial,2010,16,100,81.0,82.2,2,185,29,0
+TR-10249,LIN-10,SE Lindora,Tibás,Industrial,1986,40,250,68.9,89.2,1,116,2,1
+TR-10250,OES-08,SE Oeste,La Unión,Residencial,2025,1,37.5,46.7,60.3,2,56,25,0
+TR-10251,COL-02,SE Colima,Santa Ana,Residencial,2008,18,37.5,94.3,90.1,0,1065,119,1
+TR-10252,SUR-11,SE Sur,Desamparados,Residencial,2025,1,25,83.4,77.9,3,160,90,0
+TR-10253,COL-02,SE Colima,La Unión,Residencial,2024,2,50,81.4,78.8,1,117,53,0
+TR-10254,OES-04,SE Oeste,Montes de Oca,Residencial,2019,7,50,85.3,82.8,1,224,84,0
+TR-10255,CEN-01,SE Central,Belén,Residencial,2014,12,37.5,71.2,78.6,1,130,54,0
+TR-10256,OES-11,SE Oeste,Escazú,Comercial,2024,2,75,72.9,83.3,2,88,23,0
+TR-10257,LIN-12,SE Lindora,San José,Residencial,2000,26,25,88.6,95.1,1,51,48,0
+TR-10258,EST-05,SE Este,La Unión,Comercial,2000,26,100,83.5,94.0,1,92,13,1
+TR-10259,COL-05,SE Colima,Aserrí,Residencial,2023,3,37.5,83.5,90.2,3,112,46,0
+TR-10260,EST-06,SE Este,Mora,Industrial,2011,15,250,79.4,86.7,2,182,1,0
+TR-10261,EST-01,SE Este,Desamparados,Residencial,2012,14,50,88.8,84.7,2,172,95,0
+TR-10262,LIN-08,SE Lindora,San José,Residencial,1999,27,75,64.7,76.9,0,1058,48,0
+TR-10263,COL-08,SE Colima,Tibás,Residencial,1998,28,75,83.1,93.0,1,42,96,0
+TR-10264,CEN-04,SE Central,Goicoechea,Comercial,2000,26,50,78.3,83.1,0,459,4,1
+TR-10265,COL-06,SE Colima,Alajuelita,Residencial,2002,24,75,66.7,85.2,2,70,117,0
+TR-10266,LIN-04,SE Lindora,San José,Residencial,2025,1,75,59.7,75.9,1,123,98,1
+TR-10267,OES-05,SE Oeste,Alajuelita,Comercial,1993,33,167,56.2,79.3,0,550,28,0
+TR-10268,CEN-04,SE Central,La Unión,Residencial,2002,24,25,94.0,89.5,2,88,117,1
+TR-10269,GRA-02,SE Granadilla,Moravia,Comercial,2018,8,100,65.9,79.3,0,539,30,0
+TR-10270,COL-08,SE Colima,San José,Comercial,1997,29,167,78.5,87.6,3,29,19,0
+TR-10271,LIN-01,SE Lindora,Escazú,Residencial,2022,4,37.5,68.5,69.0,1,79,88,0
+TR-10272,CEN-10,SE Central,Vásquez de Coronado,Residencial,1996,30,75,74.7,88.7,1,184,77,0
+TR-10273,SUR-10,SE Sur,San José,Residencial,2017,9,25,54.6,67.3,0,625,101,1
+TR-10274,SUR-02,SE Sur,Escazú,Comercial,2023,3,75,70.1,76.7,2,204,17,0
+TR-10275,GRA-11,SE Granadilla,Curridabat,Comercial,2008,18,167,55.5,76.4,2,41,19,0
+TR-10276,EST-12,SE Este,Vásquez de Coronado,Residencial,2007,19,75,75.5,81.0,1,138,43,0
+TR-10277,OES-06,SE Oeste,Montes de Oca,Residencial,2007,19,75,56.5,81.4,2,186,100,0
+TR-10278,EST-04,SE Este,Mora,Industrial,2004,22,333,93.9,95.5,1,20,2,0
+TR-10279,NOR-02,SE Norte,Montes de Oca,Residencial,2009,17,25,59.4,83.3,1,185,28,0
+TR-10280,SUR-05,SE Sur,Montes de Oca,Residencial,2013,13,37.5,80.8,86.4,1,200,82,0
+TR-10281,NOR-08,SE Norte,Vásquez de Coronado,Residencial,2025,1,50,71.7,79.9,2,65,79,0
+TR-10282,CEN-08,SE Central,Goicoechea,Residencial,2008,18,50,58.7,82.0,1,102,35,0
+TR-10283,LIN-06,SE Lindora,Curridabat,Residencial,2014,12,25,54.3,74.4,1,84,46,0
+TR-10284,SUR-02,SE Sur,Aserrí,Residencial,2002,24,50,63.4,83.1,1,65,16,0
+TR-10285,COL-01,SE Colima,Mora,Residencial,2013,13,75,84.2,88.0,1,234,85,0
+TR-10286,SUR-07,SE Sur,Curridabat,Comercial,2001,25,100,78.6,90.3,2,200,10,0
+TR-10287,OES-08,SE Oeste,Escazú,Residencial,2000,26,25,56.5,84.8,0,418,97,1
+TR-10288,NOR-02,SE Norte,Escazú,Comercial,1988,38,100,88.1,94.1,3,212,27,1
+TR-10289,GRA-04,SE Granadilla,Santa Ana,Residencial,2007,19,75,92.8,89.4,1,62,90,1
+TR-10290,NOR-08,SE Norte,Desamparados,Residencial,2008,18,75,68.1,86.5,3,44,41,0
+TR-10291,EST-11,SE Este,Montes de Oca,Comercial,2011,15,167,78.0,87.4,2,59,24,0
+TR-10292,COL-09,SE Colima,Montes de Oca,Industrial,2001,25,500,45.3,73.2,0,1163,4,0
+TR-10293,SUR-03,SE Sur,Alajuelita,Residencial,1992,34,50,72.0,89.5,2,102,78,0
+TR-10294,COL-11,SE Colima,Aserrí,Residencial,2018,8,37.5,68.3,77.1,4,149,86,0
+TR-10295,NOR-06,SE Norte,Aserrí,Residencial,2008,18,75,45.8,72.2,2,97,51,0
+TR-10296,EST-10,SE Este,Belén,Residencial,2011,15,25,77.5,84.4,2,98,30,0
+TR-10297,GRA-11,SE Granadilla,Aserrí,Residencial,2010,16,75,66.0,80.8,2,75,64,1
+TR-10298,SUR-07,SE Sur,Curridabat,Comercial,2008,18,167,49.6,70.4,2,100,29,0
+TR-10299,NOR-06,SE Norte,Alajuelita,Residencial,2012,14,50,76.3,88.3,2,123,36,0
+TR-10300,OES-03,SE Oeste,Curridabat,Industrial,2018,8,333,57.9,68.8,3,56,2,0
+TR-10301,LIN-09,SE Lindora,Curridabat,Residencial,1999,27,50,63.9,85.7,2,54,85,0
+TR-10302,SUR-11,SE Sur,Vásquez de Coronado,Residencial,2016,10,50,65.2,77.3,2,125,100,0
+TR-10303,SUR-04,SE Sur,Tibás,Residencial,2007,19,50,59.2,77.7,1,117,98,0
+TR-10304,OES-12,SE Oeste,Alajuelita,Residencial,2025,1,25,55.0,75.3,1,193,77,0
+TR-10305,SUR-03,SE Sur,Curridabat,Residencial,2021,5,37.5,86.8,90.1,4,108,62,0
+TR-10306,GRA-04,SE Granadilla,Aserrí,Comercial,1992,34,167,34.1,70.6,3,54,5,0
+TR-10307,LIN-09,SE Lindora,Mora,Comercial,2004,22,50,99.8,98,1,84,24,1
+TR-10308,SUR-03,SE Sur,Aserrí,Comercial,2000,26,100,65.1,85.3,3,157,28,0
+TR-10309,COL-07,SE Colima,Tibás,Residencial,2003,23,25,85.9,91.2,1,63,108,0
+TR-10310,OES-06,SE Oeste,Vásquez de Coronado,Residencial,2013,13,25,84.3,85.9,1,231,16,0
+TR-10311,GRA-04,SE Granadilla,Goicoechea,Residencial,2014,12,75,63.8,78.6,2,30,99,0
+TR-10312,SUR-11,SE Sur,Escazú,Comercial,1998,28,75,54.5,82.8,0,1258,13,0
+TR-10313,GRA-03,SE Granadilla,Vásquez de Coronado,Industrial,2014,12,500,82.8,84.6,1,204,4,0
+TR-10314,NOR-09,SE Norte,Curridabat,Residencial,2002,24,25,74.8,86.0,1,31,46,0
+TR-10315,NOR-03,SE Norte,Belén,Residencial,2018,8,25,69.2,81.0,3,207,110,0
+TR-10316,NOR-04,SE Norte,Moravia,Comercial,2003,23,100,65.1,83.8,0,957,4,0
+TR-10317,SUR-12,SE Sur,Aserrí,Comercial,2005,21,100,78.1,78.6,1,230,5,0
+TR-10318,EST-05,SE Este,San José,Residencial,1997,29,75,81.5,86.9,1,149,102,1
+TR-10319,GRA-04,SE Granadilla,La Unión,Residencial,2025,1,50,72.6,79.1,2,97,19,0
+TR-10320,GRA-05,SE Granadilla,Escazú,Residencial,2005,21,75,73.3,85.5,1,219,18,0
+TR-10321,OES-05,SE Oeste,Tibás,Residencial,2002,24,50,77.1,92.3,1,223,108,1
+TR-10322,LIN-06,SE Lindora,Montes de Oca,Residencial,1998,28,75,91.3,91.0,1,126,84,1
+TR-10323,COL-05,SE Colima,Tibás,Residencial,2025,1,37.5,59.1,65.1,1,181,117,0
+TR-10324,SUR-08,SE Sur,Alajuelita,Residencial,2016,10,75,46.3,68.5,2,53,48,0
+TR-10325,CEN-05,SE Central,Escazú,Industrial,1999,27,333,64.8,83.6,1,194,3,1
+TR-10326,GRA-12,SE Granadilla,Belén,Residencial,2013,13,75,111.0,94.3,2,224,120,1
+TR-10327,LIN-02,SE Lindora,Vásquez de Coronado,Comercial,2015,11,75,59.1,72.7,2,140,29,0
+TR-10328,NOR-12,SE Norte,Tibás,Residencial,2004,22,37.5,57.7,77.0,2,201,118,0
+TR-10329,EST-03,SE Este,Goicoechea,Industrial,1991,35,500,103.9,98,0,825,4,1
+TR-10330,SUR-08,SE Sur,Escazú,Comercial,2011,15,100,66.0,75.4,2,41,18,0
+TR-10331,LIN-01,SE Lindora,Vásquez de Coronado,Industrial,1993,33,250,64.7,85.6,0,1263,4,1
+TR-10332,LIN-12,SE Lindora,Tibás,Residencial,2006,20,25,57.1,81.6,1,69,89,0
+TR-10333,OES-10,SE Oeste,Escazú,Residencial,1986,40,37.5,90.5,90.8,1,43,95,1
+TR-10334,LIN-08,SE Lindora,La Unión,Residencial,2001,25,50,78.9,83.5,0,482,21,1
+TR-10335,NOR-05,SE Norte,Goicoechea,Comercial,2011,15,75,79.2,82.3,0,411,4,1
+TR-10336,CEN-09,SE Central,Desamparados,Comercial,1997,29,100,49.2,78.9,1,133,26,0
+TR-10337,LIN-08,SE Lindora,San José,Comercial,2002,24,75,88.5,91.4,2,172,4,1
+TR-10338,LIN-08,SE Lindora,Goicoechea,Residencial,2017,9,50,76.3,81.8,3,183,63,0
+TR-10339,SUR-02,SE Sur,Santa Ana,Residencial,2025,1,37.5,58.1,70.0,3,137,70,0
+TR-10340,OES-06,SE Oeste,La Unión,Comercial,1992,34,50,92.3,92.6,0,818,7,1
+TR-10341,COL-12,SE Colima,Alajuelita,Residencial,2015,11,37.5,74.2,76.1,2,129,76,1
+TR-10342,OES-08,SE Oeste,Santa Ana,Residencial,2023,3,37.5,68.7,71.6,1,188,77,0
+TR-10343,COL-08,SE Colima,Moravia,Residencial,2008,18,50,89.8,90.9,2,63,76,1
+TR-10344,EST-03,SE Este,Goicoechea,Industrial,2004,22,167,52.8,77.4,1,104,1,0
+TR-10345,NOR-09,SE Norte,San José,Residencial,2009,17,25,60.6,84.4,2,197,99,0
+TR-10346,COL-12,SE Colima,Goicoechea,Comercial,2018,8,75,90.5,83.3,1,119,8,1
+TR-10347,COL-04,SE Colima,La Unión,Residencial,2004,22,50,47.1,76.3,0,611,28,0
+TR-10348,CEN-08,SE Central,Curridabat,Residencial,2009,17,25,79.1,82.0,2,127,74,0
+TR-10349,CEN-07,SE Central,Montes de Oca,Comercial,1999,27,100,85.6,90.5,1,103,19,0
+TR-10350,OES-06,SE Oeste,Moravia,Comercial,2012,14,167,79.1,88.3,3,86,14,0
+TR-10351,LIN-03,SE Lindora,Santa Ana,Residencial,1998,28,75,86.5,85.2,2,52,86,1
+TR-10352,LIN-04,SE Lindora,Aserrí,Residencial,2010,16,75,95.6,93.4,2,183,24,0
+TR-10353,CEN-08,SE Central,Vásquez de Coronado,Comercial,2016,10,100,49.0,78.7,2,42,4,0
+TR-10354,NOR-03,SE Norte,Vásquez de Coronado,Residencial,2008,18,75,87.5,89.3,1,185,50,0
+TR-10355,LIN-10,SE Lindora,Aserrí,Residencial,2025,1,50,68.8,82.7,2,93,111,0
+TR-10356,GRA-07,SE Granadilla,Montes de Oca,Comercial,2016,10,50,76.6,72.8,3,37,12,0
+TR-10357,GRA-10,SE Granadilla,Goicoechea,Residencial,2001,25,37.5,69.6,87.6,1,135,17,1
+TR-10358,SUR-12,SE Sur,San José,Comercial,1996,30,100,93.9,96.3,2,87,21,1
+TR-10359,NOR-03,SE Norte,Santa Ana,Residencial,1999,27,25,70.5,88.6,1,84,96,1
+TR-10360,NOR-10,SE Norte,Montes de Oca,Residencial,2010,16,25,71.3,81.3,2,183,97,0
+TR-10361,EST-08,SE Este,Goicoechea,Comercial,1998,28,50,58.3,79.7,0,1111,11,1
+TR-10362,COL-08,SE Colima,Escazú,Comercial,2004,22,100,63.5,74.8,0,1053,5,0
+TR-10363,OES-12,SE Oeste,Montes de Oca,Comercial,1987,39,100,79.5,89.2,0,1170,7,1
+TR-10364,LIN-03,SE Lindora,Moravia,Residencial,2002,24,75,61.0,77.5,1,213,19,0
+TR-10365,SUR-05,SE Sur,Aserrí,Comercial,2016,10,50,66.3,76.7,3,21,12,0
+TR-10366,NOR-11,SE Norte,Alajuelita,Residencial,2000,26,37.5,36.4,72.6,2,121,104,0
+TR-10367,NOR-08,SE Norte,Santa Ana,Residencial,2013,13,37.5,64.0,79.0,2,51,77,0
+TR-10368,SUR-11,SE Sur,Tibás,Comercial,2020,6,100,65.2,71.6,0,766,6,0
+TR-10369,GRA-06,SE Granadilla,La Unión,Comercial,2020,6,75,80.8,87.3,1,91,19,0
+TR-10370,EST-01,SE Este,Montes de Oca,Residencial,2024,2,25,61.0,78.8,2,29,54,0
+TR-10371,OES-11,SE Oeste,Desamparados,Comercial,2002,24,100,66.8,79.7,3,238,25,0
+TR-10372,EST-08,SE Este,Curridabat,Residencial,2019,7,50,60.8,73.3,3,130,103,0
+TR-10373,GRA-03,SE Granadilla,Vásquez de Coronado,Residencial,1994,32,50,84.1,92.5,2,150,67,1
+TR-10374,GRA-03,SE Granadilla,Tibás,Residencial,2000,26,75,81.8,90.2,0,420,114,0
+TR-10375,OES-03,SE Oeste,Goicoechea,Residencial,2010,16,37.5,49.5,74.6,0,417,105,0
+TR-10376,NOR-05,SE Norte,Curridabat,Residencial,2017,9,25,64.2,73.6,2,120,35,0
+TR-10377,CEN-12,SE Central,Goicoechea,Industrial,2008,18,500,80.4,82.3,0,1002,2,0
+TR-10378,COL-06,SE Colima,Vásquez de Coronado,Residencial,2025,1,50,58.6,66.1,0,1196,57,0
+TR-10379,EST-12,SE Este,Aserrí,Residencial,2015,11,75,76.7,83.2,2,239,78,0
+TR-10380,COL-02,SE Colima,Tibás,Residencial,2007,19,37.5,72.7,81.9,1,129,30,0
+TR-10381,OES-04,SE Oeste,Mora,Residencial,2021,5,50,63.6,76.0,1,93,19,0
+TR-10382,CEN-02,SE Central,Goicoechea,Residencial,2007,19,50,65.9,75.8,1,104,50,1
+TR-10383,EST-06,SE Este,Curridabat,Residencial,2022,4,50,83.7,84.0,2,102,55,0
+TR-10384,NOR-04,SE Norte,Mora,Comercial,2016,10,75,87.5,86.4,2,226,15,0
+TR-10385,NOR-12,SE Norte,Desamparados,Residencial,2008,18,75,80.5,87.4,2,195,34,0
+TR-10386,GRA-11,SE Granadilla,Santa Ana,Residencial,1990,36,50,53.1,77.5,1,237,98,0
+TR-10387,CEN-10,SE Central,Santa Ana,Comercial,2023,3,50,76.8,79.4,0,485,15,0
+TR-10388,EST-09,SE Este,Mora,Residencial,2005,21,37.5,70.5,70.5,1,237,99,0
+TR-10389,SUR-01,SE Sur,Vásquez de Coronado,Comercial,2025,1,75,78.8,84.2,0,582,20,0
+TR-10390,LIN-02,SE Lindora,Tibás,Comercial,2007,19,50,80.5,93.4,2,184,24,0
+TR-10391,CEN-06,SE Central,Escazú,Residencial,2018,8,50,72.2,70.1,2,75,115,0
+TR-10392,CEN-08,SE Central,Aserrí,Comercial,1998,28,50,93.7,98,1,43,24,0
+TR-10393,GRA-04,SE Granadilla,San José,Residencial,2007,19,50,76.4,83.7,4,183,44,0
+TR-10394,OES-08,SE Oeste,Moravia,Residencial,2001,25,25,74.5,86.6,0,387,115,1
+TR-10395,GRA-05,SE Granadilla,Alajuelita,Comercial,1998,28,100,69.1,92.4,2,31,6,0
+TR-10396,EST-03,SE Este,Goicoechea,Residencial,2016,10,50,74.9,81.0,1,80,102,0
+TR-10397,SUR-04,SE Sur,Belén,Residencial,2018,8,25,79.9,83.4,2,47,101,0
+TR-10398,NOR-07,SE Norte,Vásquez de Coronado,Residencial,2002,24,75,86.0,96.4,1,51,72,1
+TR-10399,LIN-10,SE Lindora,Mora,Residencial,2010,16,75,55.1,79.2,2,89,52,0
+TR-10400,CEN-09,SE Central,Montes de Oca,Residencial,2009,17,50,76.7,87.0,3,118,62,0
+TR-10401,OES-08,SE Oeste,Curridabat,Residencial,1999,27,50,75.2,84.6,0,986,29,0
+TR-10402,OES-11,SE Oeste,Tibás,Residencial,1987,39,50,82.3,87.5,1,35,116,1
+TR-10403,SUR-12,SE Sur,Curridabat,Residencial,2008,18,37.5,87.2,86.9,3,230,38,0
+TR-10404,CEN-08,SE Central,San José,Residencial,2009,17,75,42.0,75.1,1,80,49,0
+TR-10405,COL-08,SE Colima,Curridabat,Residencial,2007,19,25,50.3,75.2,1,221,97,0
+TR-10406,EST-03,SE Este,San José,Residencial,2006,20,75,59.9,77.8,0,484,30,0
+TR-10407,LIN-05,SE Lindora,Curridabat,Industrial,2005,21,333,66.1,82.5,1,89,3,0
+TR-10408,CEN-09,SE Central,Santa Ana,Residencial,2025,1,25,79.9,89.9,4,92,113,0
+TR-10409,NOR-01,SE Norte,Desamparados,Residencial,2007,19,37.5,64.6,83.2,1,169,85,0
+TR-10410,GRA-08,SE Granadilla,Curridabat,Residencial,1990,36,37.5,86.8,94.1,1,108,41,1
+TR-10411,CEN-02,SE Central,Belén,Residencial,2025,1,25,52.2,68.7,3,79,42,0
+TR-10412,EST-06,SE Este,Vásquez de Coronado,Comercial,2005,21,100,67.7,86.0,0,851,10,0
+TR-10413,OES-08,SE Oeste,Escazú,Residencial,2020,6,75,66.9,76.7,0,1052,17,0
+TR-10414,COL-06,SE Colima,Curridabat,Residencial,1992,34,25,74.9,78.7,2,205,55,0
+TR-10415,SUR-10,SE Sur,Moravia,Residencial,2005,21,37.5,56.7,82.0,2,125,94,0
+TR-10416,OES-09,SE Oeste,Goicoechea,Residencial,2017,9,37.5,59.5,75.4,3,76,120,0
+TR-10417,EST-08,SE Este,Vásquez de Coronado,Residencial,1994,32,75,73.1,88.0,2,80,120,0
+TR-10418,OES-08,SE Oeste,Escazú,Comercial,2004,22,75,113.3,98,1,180,5,1
+TR-10419,CEN-04,SE Central,Tibás,Residencial,2013,13,37.5,38.7,70.9,3,133,55,0
+TR-10420,GRA-05,SE Granadilla,Belén,Comercial,2000,26,100,74.2,92.8,1,154,23,1
+TR-10421,OES-01,SE Oeste,Vásquez de Coronado,Residencial,2010,16,50,42.5,74.3,2,213,109,0
+TR-10422,NOR-09,SE Norte,Escazú,Industrial,2012,14,333,80.5,88.8,1,71,2,0
+TR-10423,SUR-08,SE Sur,Santa Ana,Residencial,2005,21,25,71.1,82.2,1,88,64,1
+TR-10424,NOR-09,SE Norte,Curridabat,Comercial,2016,10,50,78.7,83.4,2,195,14,0
+TR-10425,CEN-03,SE Central,Alajuelita,Comercial,2003,23,75,83.9,94.3,1,86,20,0
+TR-10426,CEN-07,SE Central,Belén,Residencial,2005,21,75,43.8,66.5,0,697,57,1
+TR-10427,OES-11,SE Oeste,Vásquez de Coronado,Residencial,2003,23,75,73.9,83.2,2,145,92,0
+TR-10428,OES-03,SE Oeste,Montes de Oca,Residencial,2017,9,50,72.1,83.9,0,1177,51,0
+TR-10429,CEN-12,SE Central,Aserrí,Residencial,2003,23,25,51.6,77.0,2,38,76,0
+TR-10430,COL-08,SE Colima,Curridabat,Residencial,1992,34,75,67.2,84.4,0,811,58,0
+TR-10431,NOR-03,SE Norte,Curridabat,Residencial,2001,25,25,73.2,82.5,1,155,41,0
+TR-10432,EST-12,SE Este,Curridabat,Residencial,2008,18,75,79.5,73.3,2,114,24,0
+TR-10433,NOR-12,SE Norte,Aserrí,Residencial,2008,18,37.5,64.8,86.5,1,219,120,0
+TR-10434,SUR-07,SE Sur,Aserrí,Comercial,2005,21,50,56.6,73.7,1,140,29,0
+TR-10435,OES-11,SE Oeste,Alajuelita,Residencial,2022,4,75,60.0,70.5,1,230,32,0
+TR-10436,EST-08,SE Este,Goicoechea,Comercial,2001,25,50,55.5,89.8,0,1027,24,1
+TR-10437,COL-05,SE Colima,Goicoechea,Residencial,2017,9,25,83.4,86.8,3,108,33,0
+TR-10438,EST-04,SE Este,Escazú,Residencial,2004,22,37.5,76.5,81.3,2,71,102,0
+TR-10439,LIN-06,SE Lindora,Vásquez de Coronado,Residencial,2007,19,37.5,76.0,88.0,2,199,60,1
+TR-10440,SUR-02,SE Sur,Santa Ana,Residencial,2004,22,25,80.0,89.7,1,103,72,0
+TR-10441,COL-03,SE Colima,San José,Comercial,2010,16,167,91.1,94.1,0,1193,25,1
+TR-10442,SUR-08,SE Sur,Mora,Residencial,2006,20,75,65.5,78.9,1,168,87,0
+TR-10443,LIN-07,SE Lindora,Curridabat,Residencial,2005,21,75,78.5,92.9,0,718,24,1
+TR-10444,EST-07,SE Este,Moravia,Residencial,2004,22,25,35.0,66.4,1,202,78,0
+TR-10445,NOR-06,SE Norte,Belén,Residencial,2009,17,37.5,58.5,75.6,2,145,70,0
+TR-10446,NOR-02,SE Norte,Alajuelita,Comercial,2013,13,100,80.1,86.1,2,160,15,0
+TR-10447,EST-04,SE Este,Desamparados,Residencial,2009,17,25,62.7,70.1,0,815,120,1
+TR-10448,LIN-04,SE Lindora,Santa Ana,Residencial,2020,6,50,46.2,70.0,2,40,81,0
+TR-10449,LIN-06,SE Lindora,La Unión,Residencial,2009,17,50,92.4,91.4,3,194,111,0
+TR-10450,SUR-10,SE Sur,Moravia,Residencial,2008,18,75,85.4,90.3,2,184,44,0
+TR-10451,COL-12,SE Colima,San José,Residencial,2011,15,75,90.0,92.8,4,76,80,0
+TR-10452,CEN-11,SE Central,Alajuelita,Industrial,1991,35,167,53.8,76.1,2,49,4,0
+TR-10453,EST-10,SE Este,San José,Residencial,2010,16,50,68.3,84.3,1,203,61,0
+TR-10454,NOR-04,SE Norte,Alajuelita,Comercial,2006,20,167,73.0,84.8,1,158,7,0
+TR-10455,SUR-10,SE Sur,Moravia,Residencial,2019,7,25,60.5,69.4,2,47,102,0
+TR-10456,EST-08,SE Este,Santa Ana,Residencial,2018,8,37.5,63.5,74.8,2,239,41,0
+TR-10457,SUR-01,SE Sur,Tibás,Residencial,2015,11,37.5,69.5,86.3,2,228,43,0
+TR-10458,EST-11,SE Este,Aserrí,Comercial,2003,23,75,90.0,85.0,1,38,10,1
+TR-10459,GRA-03,SE Granadilla,Vásquez de Coronado,Residencial,2005,21,25,78.3,83.8,1,77,34,0
+TR-10460,OES-06,SE Oeste,Alajuelita,Residencial,2019,7,37.5,60.2,76.4,1,96,89,0
+TR-10461,CEN-07,SE Central,Montes de Oca,Comercial,2002,24,50,65.9,80.4,2,176,19,0
+TR-10462,CEN-07,SE Central,Escazú,Comercial,2002,24,50,87.0,86.6,0,1164,23,0
+TR-10463,COL-05,SE Colima,Alajuelita,Residencial,1999,27,50,63.8,83.3,1,217,49,0
+TR-10464,GRA-10,SE Granadilla,Curridabat,Comercial,2005,21,100,56.0,76.1,1,239,4,0
+TR-10465,OES-05,SE Oeste,Mora,Residencial,2013,13,75,60.1,75.9,0,971,61,0
+TR-10466,EST-08,SE Este,Alajuelita,Residencial,2010,16,50,41.0,75.8,1,213,115,0
+TR-10467,LIN-02,SE Lindora,Santa Ana,Residencial,2018,8,75,40.8,63.5,1,93,35,0
+TR-10468,OES-11,SE Oeste,Montes de Oca,Residencial,2014,12,50,38.5,66.5,2,166,59,0
+TR-10469,LIN-02,SE Lindora,Mora,Residencial,2007,19,50,81.4,84.9,0,1158,19,0
+TR-10470,LIN-03,SE Lindora,Vásquez de Coronado,Residencial,1994,32,75,69.8,78.9,1,157,117,1
+TR-10471,CEN-06,SE Central,Santa Ana,Residencial,2017,9,25,95.6,90.8,2,86,45,0
+TR-10472,OES-11,SE Oeste,San José,Residencial,2010,16,25,62.9,84.8,2,64,90,0
+TR-10473,OES-02,SE Oeste,Santa Ana,Residencial,2017,9,75,61.4,66.4,1,34,44,0
+TR-10474,GRA-11,SE Granadilla,Desamparados,Residencial,2017,9,37.5,67.3,73.7,1,89,87,0
+TR-10475,GRA-12,SE Granadilla,Desamparados,Residencial,2006,20,25,75.7,84.2,2,198,51,0
+TR-10476,EST-09,SE Este,Curridabat,Residencial,2020,6,75,92.7,92.1,2,73,69,0
+TR-10477,OES-11,SE Oeste,Curridabat,Residencial,2013,13,25,103.4,98,2,155,105,1
+TR-10478,GRA-03,SE Granadilla,Desamparados,Residencial,2011,15,25,51.3,73.1,2,154,28,0
+TR-10479,COL-10,SE Colima,Tibás,Residencial,2019,7,50,43.5,68.0,1,56,27,0
+TR-10480,OES-11,SE Oeste,La Unión,Residencial,2019,7,25,69.3,76.6,0,501,87,0
